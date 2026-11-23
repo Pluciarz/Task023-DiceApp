@@ -1,0 +1,5 @@
+# Plik Regime: kto i z jakiego szablonu utworzył to repozytorium. Nie zmieniaj go.
+schema: "regime/repo-config/v1"
+task: { id: "0618ef63-fb4b-45d0-af01-413bfb784d85", slug: "task-23-diceapp" }
+owner: { username: "pluciarz", id: 124045496, accepted_at: "2026-11-23T08:31:41Z" }
+source: { owner: "zsl-adwim", repo: "BM-ADWiM-Task023_DiceApp", branch: "main", sha: "9218eaeb166876f9bfe7736259601e3089bf9b4f" }
