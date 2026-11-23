@@ -1,0 +1,4 @@
+Nazwa systemu operacyjnego: Windows 11
+Nazwy środowisk programistycznych: Visual Studio 2026
+Nazwa emulatora dla aplikacji mobilnej: Pixel 7 - API 36.0
+Nazwy języków programowania: C#, XAML

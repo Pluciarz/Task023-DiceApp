@@ -1,0 +1,12 @@
+<Shell
+    x:Class="mobilna.AppShell"
+    xmlns:local="clr-namespace:mobilna"
+    xmlns:views="clr-namespace:mobilna.Views"
+    Title="mobilna">
+
+    <ShellContent
+        Title="Strona główna"
+        ContentTemplate="{DataTemplate views:MainPage}"
+        Route="MainPage" />
+
+</Shell>

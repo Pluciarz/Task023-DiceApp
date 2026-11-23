@@ -1,0 +1,17 @@
+﻿<ContentPage x:Class="mobilna.Views.MainPage"
+             Title="Strona główna"
+             xmlns:vm="clr-namespace:mobilna.ViewModels"
+             x:DataType="vm:MainViewModel"
+             Padding="10">
+    <VerticalStackLayout>
+        <Label Text="Iloma kośćmi chcesz rzucić?" HorizontalOptions="Center" FontSize="16" />
+        <Label Text="{Binding DiceCount}" HorizontalOptions="Center" FontSize="30" />
+        <Slider Minimum="1" Maximum="9" Value="{Binding DiceCount}" />
+        <VerticalStackLayout Margin="0, 20">
+            <Label Text="Uwzględniać wartość zero?" />
+            <Switch HorizontalOptions="Start" IsToggled="{Binding ZeroToggle}" />
+        </VerticalStackLayout>
+        <Button Text="Rzuć kośćmi" Command="{Binding ThrowDicesCommand}" />
+    </VerticalStackLayout>
+
+</ContentPage>

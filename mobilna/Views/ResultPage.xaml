@@ -1,0 +1,35 @@
+<ContentPage x:Class="mobilna.Views.ResultPage"
+             Title="Losowanie"
+             xmlns:vm="clr-namespace:mobilna.ViewModels"
+             xmlns:models="clr-namespace:mobilna.Models"
+             x:DataType="vm:ResultViewModel"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Name="ThisPage">
+    <ContentPage.Behaviors>
+        <toolkit:EventToCommandBehavior
+            EventName="Appearing"
+            BindingContext="{Binding Path=BindingContext, Source={x:Reference ThisPage}, x:DataType=ContentPage}"
+            Command="{Binding ThrowDicesCommand}" />
+    </ContentPage.Behaviors>
+    <Grid RowDefinitions="Auto, *, Auto" RowSpacing="10" Padding="10">
+        <Label Grid.Row="0" Text="{Binding ResultString}" HorizontalOptions="Center" FontSize="20" />
+        <CollectionView Grid.Row="1" ItemsSource="{Binding Dices}">
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout Orientation="Vertical" Span="3" HorizontalItemSpacing="10" VerticalItemSpacing="10" />
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Dice">
+                    <Image Source="{Binding ImageUrl}" />
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+            <CollectionView.Footer>
+                <Label Text="{Binding TimeString}" HorizontalOptions="Center" FontAttributes="Italic" FontSize="11" TextColor="#757575" />
+            </CollectionView.Footer>
+        </CollectionView>
+        <Grid Grid.Row="2" ColumnDefinitions="*, *" ColumnSpacing="10">
+            <Button Grid.Column="0" Text="Losuj ponownie" Command="{Binding ThrowDicesCommand}" BackgroundColor="#512BD4" />
+            <Button Grid.Column="1" Text="Powrót" Command="{Binding GoBackCommand}" BackgroundColor="#424242" />
+        </Grid>
+    </Grid>
+
+</ContentPage>

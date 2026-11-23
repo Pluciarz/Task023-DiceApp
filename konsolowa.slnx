@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="konsolowa/ConsoleApp/konsolowa.csproj" />
+  <Project Path="konsolowa/StringToolsLibrary/StringToolsLibrary.csproj" />
+  <Project Path="testy/testy.csproj" />
+</Solution>
